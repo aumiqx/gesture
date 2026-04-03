@@ -1,0 +1,44 @@
+{
+  "name": "@aumiqx/gesture",
+  "version": "0.1.0",
+  "description": "Pure-math gesture recognition. No DOM, no events, no framework. ~6KB, zero dependencies.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "gesture recognition",
+    "gesture detection",
+    "touch gestures",
+    "swipe detection",
+    "tap detection",
+    "flick detection",
+    "pointer events",
+    "pure javascript",
+    "no dom",
+    "zero dependencies",
+    "typescript"
+  ],
+  "author": "Aumiqx Technologies <axit@aumiqx.com>",
+  "license": "MIT",
+  "homepage": "https://aumiqx.com/labs/gesture/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aumiqx/gesture"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
